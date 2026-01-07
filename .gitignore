@@ -1,0 +1,56 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Build outputs
+dist/
+build/
+*/dist/
+*/build/
+
+# CDK outputs
+cdk.out/
+*/cdk.out/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.local
+.env.production.local
+
+# AWS
+.aws/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Package lock files (keep package-lock.json but ignore yarn.lock if using npm)
+yarn.lock
+
+# CDK specific
+cdk.context.json

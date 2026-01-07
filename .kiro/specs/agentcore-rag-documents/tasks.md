@@ -8,7 +8,7 @@ Plan de implementación incremental para agregar capacidades RAG al AgentCore ex
 
 ### Fase 1: MVP Básico - Infraestructura Core
 
-- [ ] 1. Crear infraestructura base RAG
+- [x] 1. Crear infraestructura base RAG
   - Crear nuevo CDK stack `AgentCoreRAGStack`
   - Configurar S3 bucket para documentos con versionado
   - Configurar OpenSearch Serverless collection para vectores

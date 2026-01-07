@@ -5,6 +5,7 @@ import { AgentCoreInfraStack } from '../lib/infra-stack';
 import { AgentCoreStack } from '../lib/runtime-stack';
 import { FrontendStack } from '../lib/frontend-stack';
 import { AuthStack } from '../lib/auth-stack';
+import { AgentCoreRAGStack } from '../lib/rag-stack';
 
 const app = new cdk.App();
 
@@ -35,6 +36,15 @@ const agentStack = new AgentCoreStack(app, 'AgentCoreRuntime', {
   userPool: authStack.userPool,
   userPoolClient: authStack.userPoolClient,
   description: 'AgentCore Runtime: Container-based agent with built-in Cognito authentication',
+});
+
+// RAG stack (independent - can be deployed separately)
+new AgentCoreRAGStack(app, 'AgentCoreRAG', {
+  env: {
+    account: process.env.CDK_DEFAULT_ACCOUNT,
+    region: process.env.CDK_DEFAULT_REGION || 'us-east-1',
+  },
+  description: 'AgentCore RAG: Document processing and vector search infrastructure',
 });
 
 // Frontend stack (depends on runtime and auth stacks)

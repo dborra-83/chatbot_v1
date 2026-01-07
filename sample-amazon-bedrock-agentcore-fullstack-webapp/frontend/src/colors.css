@@ -1,0 +1,38 @@
+/* Paleta de colores personalizada */
+:root {
+  /* Colores principales */
+  --color-dark-blue: #000024;
+  --color-petrol-blue: #0A1732;
+  --color-bright-blue: #008FD0;
+  --color-light-cyan: #E9F3FA;
+  --color-white: #FFFFFF;
+  --color-turquoise: #08BDBA;
+  --color-violet: #A56EFF;
+  --color-pink: #EE5396;
+  --color-golden-yellow: #F1C21B;
+  --color-coral-red: #ED4739;
+
+  /* Gradientes */
+  --gradient-primary: linear-gradient(135deg, var(--color-bright-blue) 0%, var(--color-turquoise) 100%);
+  --gradient-secondary: linear-gradient(135deg, var(--color-violet) 0%, var(--color-pink) 100%);
+  --gradient-accent: linear-gradient(135deg, var(--color-golden-yellow) 0%, var(--color-coral-red) 100%);
+  
+  /* Sombras */
+  --shadow-sm: 0 2px 4px rgba(0, 0, 36, 0.1);
+  --shadow-md: 0 4px 12px rgba(0, 0, 36, 0.15);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 36, 0.2);
+  --shadow-xl: 0 16px 48px rgba(0, 0, 36, 0.25);
+
+  /* Bordes redondeados */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  /* Espaciado */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+  --space-xl: 3rem;
+}
